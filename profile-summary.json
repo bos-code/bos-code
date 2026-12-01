@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-30T13:38:10.864Z",
-  "from": "2025-11-30T13:38:10.864Z",
-  "to": "2026-11-30T13:38:10.864Z",
+  "updatedAt": "2026-12-01T21:00:47.721Z",
+  "from": "2025-12-01T21:00:47.721Z",
+  "to": "2026-12-01T21:00:47.721Z",
   "coverage": "Limited access · PROFILE_STATS_TOKEN not configured",
   "metrics": {
-    "commits": 823,
-    "prs": 92,
-    "merged": 87,
+    "commits": 830,
+    "prs": 100,
+    "merged": 94,
     "issues": 22,
     "reviews": 0,
     "stars": 4,
     "followers": 6
   },
-  "contributions": 2837,
-  "restrictedContributions": 1887,
+  "contributions": 2857,
+  "restrictedContributions": 1892,
   "rank": {
     "level": "B",
-    "percentile": 57.6185728024867
+    "percentile": 56.85282170303447
   },
   "streak": {
-    "current": 7,
+    "current": 9,
     "longest": 20
   },
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 5170268
+      "bytes": 5998331
     },
     {
       "name": "JavaScript",
-      "bytes": 1359585
+      "bytes": 1557353
     },
     {
       "name": "HTML",
@@ -44,12 +44,12 @@
       "bytes": 283064
     },
     {
-      "name": "SCSS",
-      "bytes": 123714
+      "name": "PLpgSQL",
+      "bytes": 187279
     },
     {
-      "name": "PLpgSQL",
-      "bytes": 117633
+      "name": "SCSS",
+      "bytes": 123714
     },
     {
       "name": "Kotlin",
