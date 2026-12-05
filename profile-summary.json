@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T04:15:29.654Z",
-  "from": "2025-12-04T04:15:29.654Z",
-  "to": "2026-12-04T04:15:29.654Z",
+  "updatedAt": "2026-12-05T11:55:43.844Z",
+  "from": "2025-12-05T11:55:43.844Z",
+  "to": "2026-12-05T11:55:43.844Z",
   "coverage": "Limited access · PROFILE_STATS_TOKEN not configured",
   "metrics": {
     "commits": 832,
@@ -19,7 +19,7 @@
     "percentile": 56.67268641331118
   },
   "streak": {
-    "current": 11,
+    "current": 0,
     "longest": 20
   },
   "languages": [
