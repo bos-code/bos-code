@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-13T17:39:15.209Z",
-  "from": "2025-12-13T17:39:15.209Z",
-  "to": "2026-12-13T17:39:15.209Z",
+  "updatedAt": "2026-12-14T19:12:00.082Z",
+  "from": "2025-12-14T19:12:00.082Z",
+  "to": "2026-12-14T19:12:00.082Z",
   "coverage": "Limited access · PROFILE_STATS_TOKEN not configured",
   "metrics": {
-    "commits": 865,
-    "prs": 111,
-    "merged": 106,
+    "commits": 887,
+    "prs": 126,
+    "merged": 120,
     "issues": 22,
     "reviews": 0,
     "stars": 4,
     "followers": 6
   },
-  "contributions": 3064,
-  "restrictedContributions": 2053,
+  "contributions": 3112,
+  "restrictedContributions": 2064,
   "rank": {
     "level": "B",
-    "percentile": 55.81451480800072
+    "percentile": 54.71743269029956
   },
   "streak": {
-    "current": 7,
+    "current": 8,
     "longest": 20
   },
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 6071140
+      "bytes": 6126869
     },
     {
       "name": "JavaScript",
-      "bytes": 1604817
+      "bytes": 1610023
     },
     {
       "name": "HTML",
@@ -45,7 +45,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 283323
+      "bytes": 292900
     },
     {
       "name": "PLpgSQL",
@@ -54,6 +54,10 @@
     {
       "name": "SCSS",
       "bytes": 123714
+    },
+    {
+      "name": "Vue",
+      "bytes": 115697
     },
     {
       "name": "Kotlin",
@@ -66,10 +70,6 @@
     {
       "name": "Shell",
       "bytes": 40953
-    },
-    {
-      "name": "Vue",
-      "bytes": 39624
     },
     {
       "name": "Dockerfile",
